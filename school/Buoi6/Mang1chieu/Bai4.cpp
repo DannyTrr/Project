@@ -2,7 +2,6 @@
 using namespace std;
 int main()
 {
-    std::cout << "Chao mung den voi chuong trinh!" << std::endl;
     int a[100], n, x;
     cout << " Nhap n = ";
     cin >> n;
