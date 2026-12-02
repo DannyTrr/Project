@@ -39,5 +39,4 @@ int main()
     cout << " Tong cac phan tu  la :" << tong << endl;
     cout << " Tong cac phan tu chan la :" << tongchan << endl;
     return 0;
-    
 }
