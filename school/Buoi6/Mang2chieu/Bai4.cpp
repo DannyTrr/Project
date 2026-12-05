@@ -22,7 +22,6 @@ int main()
         for (int j =0; j < n; j++)
         { 
             cout << setw(5) << a[i][j];
-            cout << a[i][j] << " ";
         }
         cout << endl;
     }
