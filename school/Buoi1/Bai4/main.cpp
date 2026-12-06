@@ -12,6 +12,7 @@ int main()
     else if (dtb>=6.5)
     {
         cout << " Xep loai : Kha " << endl;
+
     }
     else if (dtb >=5)
     {

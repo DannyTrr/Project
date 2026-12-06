@@ -2,30 +2,30 @@
 using namespace std;
 int main ()
 { 
-    int masanPham, soLuong;
+    int maDU, soLuong;
     double donGia = 0, tlGiam=0;
-    cout << " Nhap ma san pham : "<< endl ;
-    cout << " 1. Vo (10000)" << endl;
-    cout << " 2. But (5000)" << endl;
-    cout << " 3. Tai nghe (200000)" << endl;
-    cout << " Chon ma sp (1-3): "<< endl;
-    cin >> masanPham;
-    switch (masanPham)
+    cout << " Nhap ma do uong : "<< endl ;
+    cout << " 1. Ca phe den " << endl;
+    cout << " 2. Ca phe sua " << endl;
+    cout << " 3. Tra dao" << endl;
+    cout << " Chon ma do uong (1-3): "<< endl;
+    cin >> maDU;
+    switch (maDU)
     { 
         case 1:
-        cout<< " Ban dan chon SP 1 " << endl;
-        donGia =10000;
+        cout<< " Ban da chon SP 1 " << endl;
+        donGia =20000;
         break;
         case 2: 
-        cout << " Ban dan chon SP 2 " << endl;
-        donGia = 5000;
+        cout << " Ban da chon SP 2 " << endl;
+        donGia = 25000;
         break;
         case 3:
-        cout << " Ban dan chon SP 3 " << endl;
-        donGia = 200000;
+        cout << " Ban da chon SP 3 " << endl;
+        donGia = 30000;
         break;
         default:
-        cout << " Ma san pham khong hop le " << endl;
+        cout << " Ma do uong khong hop le " << endl;
         return 0;
     }
     cout << " Nhap so luong : " << endl;
@@ -41,11 +41,11 @@ int main ()
     }
     else if ( soLuong<=5)
     { 
-        tlGiam = 0.05 ;
+        tlGiam = 0.08 ;
     }
     else 
     { 
-        tlGiam = 0.1 ;
+        tlGiam = 0.15 ;
     }
     double thanhTien = donGia * soLuong;
     double tienGiam = thanhTien * tlGiam;

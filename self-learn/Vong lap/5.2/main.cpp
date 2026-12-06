@@ -12,7 +12,7 @@ int main()
         cin>>n;
         return 0;
     }
-    long long P =0, Q =0, R=0, S=0, U=0, V=0, X=0;
+    long long P =0, Q =1, R=0, S=0, U=0, V=0, X=0;
     double T=0.0;
     for (int i=1; i<=n; i++)
     { 

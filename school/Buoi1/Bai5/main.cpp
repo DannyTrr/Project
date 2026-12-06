@@ -8,6 +8,7 @@ int main ()
     if (x<=0)
     {
         cout <<"So dien tieu thu khong hop le "<< endl;
+        return 1;
     }
     if (x<=50)
     {
@@ -23,5 +24,4 @@ int main ()
     }
     cout << " Tong tien dien phai tra la :" << tong <<" VND" <<endl ;
     return 0;
-
 }

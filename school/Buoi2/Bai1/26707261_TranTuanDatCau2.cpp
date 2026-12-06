@@ -2,23 +2,23 @@
 using namespace std;
 int main ()
 {
-    int loaiMon;
+    int loaiDG;
     float diem;
-    cout << " Nhap loai mon hoc: " << endl;
-    cout << " 1. Mon ly thuyet " << endl;
-    cout << " 2. Mon thuc hanh " << endl;
+    cout << " Nhap loai bai danh gia: " << endl;
+    cout << " 1. Bai thi thuc hanh tren may " << endl;
+    cout << " 2. Bai thi van dap " << endl;
     cout << "Chon 1 hoac 2 :" << endl;
-    cin >> loaiMon;
-    switch ( loaiMon)
+    cin >> loaiDG;
+    switch ( loaiDG)
     {
         case 1:
-            cout << " Ban da chon mon ly thuyet"<< endl;
+            cout << " Ban da chon bai thi thuc hanh tren may"<< endl;
             break;
         case 2: 
-            cout << " Ban da chon mon thuc hanh " << endl;
+            cout << " Ban da chon bai thi van dap" << endl;
         break ;
         default: 
-            cout << " Mon hoc khong hop le " << endl;
+            cout <<"Hinh thuc khong hop le"  << endl;
             return 0;
     }
      cout << " Nhap diem cua ban : " << endl;
@@ -30,21 +30,21 @@ int main ()
      }
     else
     {
-        if (diem < 5)
+        if (diem < 4)
         {
             cout << "Khong dat" << endl;
         }
-        else if (diem < 6.5)
+        else if (diem < 6)
         {
-            cout << " Trung binh " << endl;
+            cout << " Dat " << endl;
         }
-        else if ( diem < 8.0)
+        else if ( diem < 8.5)
         { 
             cout << " Kha " << endl;
         }
         else 
         { 
-            cout << " Gioi " << endl;
+            cout << " Xuat sac " << endl;
         }
     }
     return 0;
