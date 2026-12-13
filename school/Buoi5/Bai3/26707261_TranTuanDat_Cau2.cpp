@@ -19,7 +19,7 @@ double tinhTienGiaCong (int cm2)
 { 
     if (cm2 <=50)
     { 
-        return cm2 * 1.500;
+         return cm2 * 1.500;
     }
     else if (cm2 <= 200)
     { 

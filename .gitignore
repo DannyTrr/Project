@@ -1,1 +1,17 @@
+# File chay bien dich C++
+main
+a.out
+*.out
+*.exe
+school/Buoi6/Bai2/1
+school/Buoi6/Kiemtra/TranTuanDat_Ngay10
+
+# File dung luong lon / thuc hanh Linux khong day len repo C++
 *.img
+*.tar
+*.tar.gz
+school/Buoi1/Bai1/ThucHanh/
+school/Buoi1/Bai1/Thuchanh/
+
+# Cau hinh editor
+.vscode/

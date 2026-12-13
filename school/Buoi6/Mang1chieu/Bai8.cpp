@@ -12,7 +12,7 @@ void Xuatmang(int a[], int n)
 { 
     for(int i = 0; i<n; i++)
     { 
-        cout << "Nhap a["<< i <<"] : " << a[i] << endl;
+        cout << "a["<< i <<"] : " << a[i] << endl;
     }
     cout << endl;
 }
@@ -43,12 +43,8 @@ bool lasoNT(int x)
     {
         return false;
     }
-for (int i = 2; i*i<=x; i++)
+for (int i = 2; i <= x / i; i++)
 {
-if ( x < 2)
-{ 
-    return false ;
-}
 if (x % i == 0)
 { 
     return false;
@@ -65,7 +61,7 @@ void invitrisoNT(int a[], int n)
       if(lasoNT(a[i]))
       { 
         timThay = true;
-        cout << " Vi tri so nguyen to "<< a[i] << " la vi tri thu" << i << endl ;
+        cout << " Vi tri so nguyen to "<< a[i] << " la vi tri thu " << i << endl ;
       }
     }
     }
@@ -109,7 +105,11 @@ int main()
 { 
     int n;
     cout << " Nhap so phan tu cua mang : ";
-    cin >> n;
+    if (!(cin >> n) || n < 0 || n > 100)
+    {
+        cout << "So phan tu khong hop le!" << endl;
+        return 1;
+    }
     int a[100];
     Nhapmang(a, n);
     Xuatmang(a, n);

@@ -24,9 +24,9 @@ int NhapsoluongSV()
     while (n < 1 || n > 50);
     return n;
 }
-void Nhap(Sinhvien a[], int k)
+void Nhap(Sinhvien a[], int n)
 { 
-    for (int i = 0; i < k; i ++)
+    for (int i = 0; i < n; i ++)
     { 
         cout << " Nhap ho ten sinh vien thu " << i + 1 << " : ";
         cin.ignore();
@@ -39,11 +39,11 @@ void Nhap(Sinhvien a[], int k)
         cin >> a[i].DiemTB;
     }
 }
-void Xuat(Sinhvien a[], int k)
+void Xuat(Sinhvien a[], int n)
 { 
     cout << " -------------Danh sach sinh vien--------------:" << endl;
     cout << setw(5) << " STT" << setw(20) << "Ho va ten" << setw(15) << "Ngay sinh" << setw(10) << "MSSV" << setw(15) << "Diem TB" << endl;
-    for (int i = 0; i < k; i++)
+    for (int i = 0; i < n; i++)
     { 
         cout << setw(5) << i + 1 << setw(20) << a[i].Ten << setw(15) << a[i].Ngaysinh << setw(10) << a[i].mssv << setw(15) << fixed << setprecision(2) << a[i].DiemTB << endl;
     }
@@ -51,7 +51,7 @@ void Xuat(Sinhvien a[], int k)
 int main()
 { 
     int n = NhapsoluongSV();
-    Sinhvien a[n];
+    Sinhvien a[50];
     Nhap(a, n);
     Xuat(a, n);
     return 0;
